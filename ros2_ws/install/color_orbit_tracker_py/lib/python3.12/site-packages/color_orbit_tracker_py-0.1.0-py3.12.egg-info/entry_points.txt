@@ -1,0 +1,2 @@
+[console_scripts]
+color_orbit_tracker_node = color_orbit_tracker_py.color_orbit_tracker_node:main

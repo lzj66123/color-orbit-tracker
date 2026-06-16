@@ -1,0 +1,41 @@
+[0.896s] Invoking command in '/home/lzj/ros2_ws/src/color_orbit_tracker_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lzj/ros2_ws/build/color_orbit_tracker_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/color_orbit_tracker_py build --build-base /home/lzj/ros2_ws/build/color_orbit_tracker_py/build install --record /home/lzj/ros2_ws/build/color_orbit_tracker_py/install.log --single-version-externally-managed install_data
+[1.186s] running egg_info
+[1.186s] creating ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info
+[1.204s] writing ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/PKG-INFO
+[1.204s] writing dependency_links to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/dependency_links.txt
+[1.205s] writing entry points to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/entry_points.txt
+[1.205s] writing requirements to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/requires.txt
+[1.205s] writing top-level names to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/top_level.txt
+[1.205s] writing manifest file '../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/SOURCES.txt'
+[1.242s] reading manifest file '../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/SOURCES.txt'
+[1.243s] writing manifest file '../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/SOURCES.txt'
+[1.243s] running build
+[1.244s] running build_py
+[1.244s] creating /home/lzj/ros2_ws/build/color_orbit_tracker_py/build
+[1.244s] creating /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib
+[1.244s] creating /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py
+[1.244s] copying color_orbit_tracker_py/__init__.py -> /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py
+[1.244s] copying color_orbit_tracker_py/color_orbit_tracker_node.py -> /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py
+[1.244s] running install
+[1.252s] running install_lib
+[1.271s] creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py
+[1.271s] copying /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py/__init__.py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py
+[1.272s] copying /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py/color_orbit_tracker_node.py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py
+[1.272s] byte-compiling /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py/__init__.py to __init__.cpython-312.pyc
+[1.272s] byte-compiling /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py/color_orbit_tracker_node.py to color_orbit_tracker_node.cpython-312.pyc
+[1.291s] running install_data
+[1.291s] creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index
+[1.291s] creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index/resource_index
+[1.291s] creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index/resource_index/packages
+[1.291s] copying resource/color_orbit_tracker_py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index/resource_index/packages
+[1.292s] copying package.xml -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py
+[1.292s] creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/launch
+[1.292s] copying launch/color_orbit_tracker.launch.py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/launch
+[1.292s] creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/config
+[1.292s] copying config/params.yaml -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/config
+[1.292s] running install_egg_info
+[1.313s] Copying ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info to /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py-0.1.0-py3.12.egg-info
+[1.315s] running install_scripts
+[1.461s] Installing color_orbit_tracker_node script to /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/color_orbit_tracker_py
+[1.462s] writing list of installed files to '/home/lzj/ros2_ws/build/color_orbit_tracker_py/install.log'
+[1.505s] Invoked command in '/home/lzj/ros2_ws/src/color_orbit_tracker_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lzj/ros2_ws/build/color_orbit_tracker_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/color_orbit_tracker_py build --build-base /home/lzj/ros2_ws/build/color_orbit_tracker_py/build install --record /home/lzj/ros2_ws/build/color_orbit_tracker_py/install.log --single-version-externally-managed install_data

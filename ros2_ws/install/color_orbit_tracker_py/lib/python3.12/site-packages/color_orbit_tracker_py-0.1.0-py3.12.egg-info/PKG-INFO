@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: color-orbit-tracker-py
+Version: 0.1.0
+Summary: ROS 2 Jazzy Python color orbit tracker with RealSense depth and camera yaw compensation.
+Maintainer: user
+Maintainer-email: user@example.com
+License: Apache-2.0

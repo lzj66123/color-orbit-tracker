@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info
+writing ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/PKG-INFO
+writing dependency_links to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/dependency_links.txt
+writing entry points to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/entry_points.txt
+writing requirements to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/requires.txt
+writing top-level names to ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/top_level.txt
+writing manifest file '../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/SOURCES.txt'
+reading manifest file '../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/SOURCES.txt'
+writing manifest file '../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lzj/ros2_ws/build/color_orbit_tracker_py/build
+creating /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib
+creating /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py
+copying color_orbit_tracker_py/__init__.py -> /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py
+copying color_orbit_tracker_py/color_orbit_tracker_node.py -> /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py
+running install
+running install_lib
+creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py
+copying /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py/__init__.py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py
+copying /home/lzj/ros2_ws/build/color_orbit_tracker_py/build/lib/color_orbit_tracker_py/color_orbit_tracker_node.py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py
+byte-compiling /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py/color_orbit_tracker_node.py to color_orbit_tracker_node.cpython-312.pyc
+running install_data
+creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index
+creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index/resource_index
+creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index/resource_index/packages
+copying resource/color_orbit_tracker_py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/ament_index/resource_index/packages
+copying package.xml -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py
+creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/launch
+copying launch/color_orbit_tracker.launch.py -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/launch
+creating /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/config
+copying config/params.yaml -> /home/lzj/ros2_ws/install/color_orbit_tracker_py/share/color_orbit_tracker_py/config
+running install_egg_info
+Copying ../../build/color_orbit_tracker_py/color_orbit_tracker_py.egg-info to /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/python3.12/site-packages/color_orbit_tracker_py-0.1.0-py3.12.egg-info
+running install_scripts
+Installing color_orbit_tracker_node script to /home/lzj/ros2_ws/install/color_orbit_tracker_py/lib/color_orbit_tracker_py
+writing list of installed files to '/home/lzj/ros2_ws/build/color_orbit_tracker_py/install.log'
